@@ -1,11 +1,26 @@
-- 👋 Hi, I’m @nicolopennucci
-- 👀 I’m interested in Computational Social Science
-- 🌱 I’m currently learning Machine Learning and Natural Language Processing
-- 💞️ I’m looking to collaborate on Text Analytics Projects
-- 📫 How to reach me nicolo.pennucci@sns.it
-- Amateur Triathlete
+# Nicolò Pennucci, Ph.D.
 
-<!---
-nicolopennucci/nicolopennucci is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
+Postdoctoral Researcher and Course Convenor at the Université de Namur.
+
+My research lies at the intersection of political science, political sociology and computational social science.
+
+### Research interests
+
+- Computational Social Science
+- Natural Language Processing and Large Language Models
+- Political Communication
+- Populism and Political Hostility
+- Digital Political Socialisation
+- Social Movements
+- Populism
+
+### Teaching and research materials
+
+This GitHub profile hosts research code, methodological tutorials and teaching materials for computational text analysis in the Social Sciences and Humanities.
+
+### Outside Academia
+
+Amateur Runner and Triathlete 
+Next challenge, Prague Half Maraton (April 2027)
+
 --->
